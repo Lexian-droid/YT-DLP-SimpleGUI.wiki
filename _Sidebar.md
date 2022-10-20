@@ -1,1 +1,2 @@
-# Inputs
+# General Information
+* Inputs
