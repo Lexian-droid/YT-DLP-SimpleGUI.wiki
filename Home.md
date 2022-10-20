@@ -20,6 +20,6 @@ Here are some locations that may be useful to you.
 
 
 
-* Link 1
+* [Inputs](https://github.com/Lexian-droid/YT-DLP-SimpleGUI/wiki/General-Information---Inputs)
 * Link 2
 * Link 3
